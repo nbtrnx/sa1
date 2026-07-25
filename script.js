@@ -101,7 +101,13 @@ if (modal) {
 // Work modals (works page): static modals opened via data-open-modal buttons.
 // Pages show one at a time; arrows or ArrowLeft/ArrowRight flip pages.
 document.querySelectorAll('.work-modal').forEach((m) => {
-  const close = () => { m.hidden = true; document.body.classList.remove('modal-open'); };
+  const close = () => {
+    m.hidden = true;
+    document.body.classList.remove('modal-open');
+    m.querySelectorAll('video').forEach((v) => v.pause());
+    // reset embedded players (YouTube) so they stop on close
+    m.querySelectorAll('iframe').forEach((f) => { f.src = f.src; });
+  };
   m.querySelectorAll('[data-modal-close]').forEach((el) => el.addEventListener('click', close));
 
   const pages = [...m.querySelectorAll('.work-modal__stage img')];

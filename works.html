@@ -28,11 +28,14 @@
         <button class="button" type="button" data-open-modal="work-modal-ad">&gt; SEE MORE</button>
       </div></div>
     </article>
-    <article class="card" id="short-film">
-      <div class="thumb" role="img" aria-label="Film work thumbnail"></div>
-      <div class="content"><h2>Title aaaaaaaaaaaaaa</h2><div class="action">
+    <article class="card card--landscape" id="short-film">
+      <img class="thumb thumb--contain" src="img/works/short-film/thumb.jpg"
+           alt="The Great Coke Chase">
+      <div class="content"><h2>The Great Coke Chase</h2>
+      <p class="card-members">Op: Nanasa, Marin&ensp;|&ensp;Shortfilm: Aishah, Momoka&ensp;|&ensp;Ed: Kimura / little, Hosokawa</p>
+      <div class="action">
         <a class="tag" href="#short-film">#Short Film</a>
-        <a class="button" href="#">&gt; SEE MORE</a>
+        <button class="button" type="button" data-open-modal="work-modal-film">&gt; SEE MORE</button>
       </div></div>
     </article>
     <article class="card" id="game">
@@ -66,6 +69,20 @@
       <button class="work-modal__nav work-modal__nav--next" type="button" aria-label="Next page">&#8250;</button>
     </div>
     <p class="work-modal__counter">1 / 4</p>
+  </div>
+</div>
+<div class="work-modal" id="work-modal-film" hidden>
+  <div class="work-modal__backdrop" data-modal-close></div>
+  <div class="work-modal__panel" role="dialog" aria-modal="true" aria-labelledby="work-modal-film-title">
+    <button class="work-modal__close" type="button" data-modal-close aria-label="Close">&#215;</button>
+    <h2 class="work-modal__title" id="work-modal-film-title">The Great Coke Chase</h2>
+    <p class="work-modal__members">Op: Nanasa, Marin<br>Shortfilm: Aishah, Momoka<br>Ed: Kimura / little, Hosokawa</p>
+    <p class="work-modal__desc">A short film written, shot and edited by the short film team.</p>
+    <div class="work-modal__video-wrap">
+      <iframe src="https://www.youtube.com/embed/Oa4M3PnOSm8?enablejsapi=1" title="The Great Coke Chase"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+    </div>
   </div>
 </div>
 <script src="script.js" defer></script>
