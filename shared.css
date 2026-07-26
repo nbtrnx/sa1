@@ -15,7 +15,7 @@
   justify-content: space-between;
   height: var(--header-h);
   padding-inline: max(20px, calc((100% - 1160px) / 2));
-  background: #fff3f3;
+  background: #ffe4e4;
 }
 
 .site-header a {
