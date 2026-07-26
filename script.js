@@ -32,10 +32,11 @@ document.querySelectorAll('[data-carousel]').forEach((row) => {
 
 // Member modal: tap a member card to see photo + name + team/role.
 // Fill in real info by adding data-team="..." data-role="..." to a card button.
-// Apply per-member crop settings: data-photo-pos (position), data-photo-zoom (scale)
-const applyPhotoCrop = (img, card) => {
-  const pos = card.dataset.photoPos || 'center';
-  const zoom = parseFloat(card.dataset.photoZoom || '1');
+// Apply per-member crop settings: data-photo-pos (position), data-photo-zoom (scale).
+// data-photo-pos-modal / data-photo-zoom-modal override them for the modal only.
+const applyPhotoCrop = (img, card, forModal = false) => {
+  const pos = (forModal && card.dataset.photoPosModal) || card.dataset.photoPos || 'center';
+  const zoom = parseFloat((forModal && card.dataset.photoZoomModal) || card.dataset.photoZoom || '1');
   img.style.objectPosition = pos;
   img.style.transformOrigin = pos;
   img.style.transform = zoom !== 1 ? `scale(${zoom})` : '';
@@ -66,7 +67,7 @@ if (modal) {
       photoEl.src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
       photoEl.alt = '';
     }
-    applyPhotoCrop(photoEl, card);
+    applyPhotoCrop(photoEl, card, true);
     nameEl.textContent = name;
     // data attribute absent -> placeholder; set but empty (data-team="") -> row hidden
     teamEl.parentElement.hidden = card.dataset.team === '';

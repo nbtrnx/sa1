@@ -27,6 +27,7 @@
       >
     </section>
 
+    <!-- Works section (hidden for now)
     <section class="section works-section" aria-labelledby="works-title">
       <div class="container">
         <div class="section-heading">
@@ -52,15 +53,16 @@
         <nav class="dots dots--works" data-dots="works" aria-label="Works carousel"></nav>
       </div>
     </section>
+    -->
 
     <section class="section members-section" aria-labelledby="members-title">
       <div class="container">
         <div class="section-heading">
-          <h2 id="members-title">Members</h2><span class="arrow" aria-hidden="true"></span>
+          <h2 id="members-title">Members</h2>
         </div>
         <!-- 顔写真: <span class="member-photo"><img src="img/members/xxx.jpg" alt="名前"></span>
              モーダルのteam/roleは data-team="..." data-role="..." をカードのbuttonに追加すると表示される -->
-        <div class="card-row" data-carousel="members">
+        <div class="member-grid">
           <button type="button" class="card card--member" data-team="" data-role="Head Cheerleader" data-photo-zoom="1.1" data-major="Teaching">
             <span class="member-photo"><img src="img/members/maki.jpg" alt="Maki"></span>
             <p class="member-name">Maki</p>
@@ -121,8 +123,8 @@
             <div class="member-photo" role="img" aria-label="Member photo"></div>
             <p class="member-name">Ken Young</p>
           </button>
-          <button type="button" class="card card--member" data-team="opening" data-role="Made a script of presentation" data-major="Making film">
-            <div class="member-photo" role="img" aria-label="Member photo"></div>
+          <button type="button" class="card card--member" data-team="opening" data-role="Made a script of presentation" data-major="Making film" data-photo-pos-modal="center 45%">
+            <span class="member-photo"><img src="img/members/nanasa.jpg" alt="Nanasa"></span>
             <p class="member-name">Nanasa</p>
           </button>
           <button type="button" class="card card--member" data-team="opening" data-role="filming, creating comic-style images of the cast, and editing" data-photo-pos="center 25%" data-major="3DCG AI">
@@ -138,10 +140,10 @@
             <p class="member-name">Hosokawa</p>
           </button>
         </div>
-        <nav class="dots dots--wide" data-dots="members" aria-label="Members carousel"></nav>
       </div>
     </section>
 
+    <!-- Blog section (hidden for now)
     <section class="section blog-section" aria-labelledby="blog-title">
       <div class="container">
         <div class="section-heading">
@@ -158,6 +160,7 @@
         <nav class="dots dots--wide" data-dots="blog" aria-label="Blog carousel"></nav>
       </div>
     </section>
+    -->
   </main>
 
   <footer class="site-footer">

@@ -15,10 +15,9 @@ html { scroll-behavior: smooth; }
 body { min-width: 320px; margin: 0; background: #fff; }
 a { color: inherit; }
 
-/* Side padding per Design Rules page: 100px desktop / 50px mobile.
-   Content scaled to 75% of the Figma frame sizes. */
+/* Side margin: 200px desktop / 50px mobile */
 .container {
-  width: min(653px, 100% - 200px);
+  width: calc(100% - 400px);
   margin-inline: auto;
 }
 
@@ -96,6 +95,14 @@ a { color: inherit; }
 }
 
 .works-section { padding-top: clamp(42px, 5.33vw, 80px); }
+
+/* Members tile grid (carousel disabled while Works/Blog are hidden) */
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: clamp(14px, 1.8vw, 28px);
+  margin-top: clamp(21px, 2.98vw, 45px);
+}
 .members-section, .blog-section { padding-top: clamp(63px, 9.56vw, 146px); }
 
 /* Card rows: horizontal carousels showing 3 cards per view, scroll for the rest */
@@ -351,6 +358,8 @@ body.modal-open { overflow: hidden; }
     padding-bottom: 10px;
     -webkit-overflow-scrolling: touch;
   }
+
+  .member-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
 
   .members-section, .blog-section { padding-top: 90px; }
   .dots--works { margin-top: 44px; }
