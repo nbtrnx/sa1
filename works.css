@@ -243,11 +243,25 @@ h1 {
 }
 
 .work-modal__desc {
-  margin: 0 0 18px;
+  margin: 18px 0 0;
   color: #333;
   font-size: 15px;
   line-height: 1.8;
+  text-align: left;
 }
+
+.work-modal__desc h3 {
+  margin: 22px 0 6px;
+  color: var(--accent);
+  font-size: 17px;
+  letter-spacing: .03em;
+}
+
+.work-modal__desc h3:first-child { margin-top: 0; }
+
+.work-modal__desc p { margin: 0 0 12px; }
+
+.work-modal__desc strong { color: var(--accent); font-weight: 700; }
 
 .work-modal__viewer {
   display: grid;
