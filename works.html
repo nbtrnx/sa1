@@ -15,7 +15,7 @@
 <main class="page">
   <header><h1>Works</h1><nav class="filters" aria-label="Work categories">
     <a href="#short-film">#Short Film</a>
-    <a href="#advertisement">#Advertisement</a><a href="#game">#Game</a>
+    <a href="#advertisement">#Advertisement</a><a href="#game">#Game</a><a href="#web">#Web</a>
   </nav></header>
   <section class="works" aria-label="Works">
     <article class="card card--landscape" id="advertisement">
@@ -38,12 +38,24 @@
         <button class="button" type="button" data-open-modal="work-modal-film">&gt; SEE MORE</button>
       </div></div>
     </article>
-   <article class="card" id="game">
-     <img class="thumb thumb--contain" src="img/works/game/thumb.png"
+    <article class="card card--landscape" id="game">
+      <img class="thumb thumb--contain" src="img/works/game/thumb.png"
            alt="game image">
-      <div class="content"><h2>Unity Web Player | English_groupwork</h2><div class="action">
-        <p class="card-members">Masayan</p>
-        <a class="tag" href="#game">#Game</a><a class="button" data-open-modal="work-modal-game">&gt; SEE MORE</a>
+      <div class="content"><h2>Unity Web Player | English_groupwork</h2>
+      <p class="card-members">Masayan</p>
+      <div class="action">
+        <a class="tag" href="#game">#Game</a>
+        <button class="button" type="button" data-open-modal="work-modal-game">&gt; SEE MORE</button>
+      </div></div>
+    </article>
+    <article class="card card--landscape" id="web">
+      <img class="thumb thumb--contain" src="img/works/web/thumb.jpg"
+           alt="ENG SA G1 website home page">
+      <div class="content"><h2>ENG SA G1 Website</h2>
+      <p class="card-members">Ginga / Misaki / Nobuteru / Youmi</p>
+      <div class="action">
+        <a class="tag" href="#web">#Web</a>
+        <button class="button" type="button" data-open-modal="work-modal-web">&gt; SEE MORE</button>
       </div></div>
     </article>
   </section>
@@ -58,8 +70,6 @@
     <button class="work-modal__close" type="button" data-modal-close aria-label="Close">&#215;</button>
     <h2 class="work-modal__title" id="work-modal-ad-title">Welcome to the SA Class</h2>
     <p class="work-modal__members">Maiko / Soomin / Amane</p>
-    <p class="work-modal__desc">A collage-style advertisement introducing the ENG SA G1 class,
-      featuring photos of all the members.</p>
     <div class="work-modal__viewer">
       <button class="work-modal__nav work-modal__nav--prev" type="button" aria-label="Previous page">&#8249;</button>
       <div class="work-modal__stage">
@@ -124,6 +134,28 @@
     <p class="work-modal__members">Masayan</p>
     <div class="work-modal__video-wrap">
       <iframe src="game/index.html"></iframe>
+    </div>
+  </div>
+</div>
+<div class="work-modal" id="work-modal-web" hidden>
+  <div class="work-modal__backdrop" data-modal-close></div>
+  <div class="work-modal__panel" role="dialog" aria-modal="true" aria-labelledby="work-modal-web-title">
+    <button class="work-modal__close" type="button" data-modal-close aria-label="Close">&#215;</button>
+    <h2 class="work-modal__title" id="work-modal-web-title">ENG SA G1 Website</h2>
+    <p class="work-modal__members">Ginga / Misaki / Nobuteru / Youmi</p>
+    <img class="work-modal__shot" src="img/works/web/thumb.jpg" alt="ENG SA G1 website home page">
+    <div class="work-modal__desc">
+      <p>As the website team, we manage the technical and visual home for our English Production
+        class. While other teams focus on writing text, creating videos, or managing social media,
+        our job is to bring it all together online.</p>
+      <p><strong>Coding &amp; Maintenance:</strong> Updating the GitHub Pages site with fresh code
+        and managing formatting.</p>
+      <p><strong>UI/UX Design:</strong> Designing a clean, professional layout so visitors can
+        easily browse through every member&#8217;s work blog.</p>
+      <p><strong>Content Integration:</strong> Gathering text, images, and project data from all
+        classmates and formatting it neatly into the site&#8217;s code.</p>
+      <p><strong>Quality Assurance:</strong> Testing the website across different web browsers and
+        mobile devices to ensure a seamless reading experience.</p>
     </div>
   </div>
 </div>
