@@ -38,10 +38,11 @@
         <button class="button" type="button" data-open-modal="work-modal-film">&gt; SEE MORE</button>
       </div></div>
     </article>
-    <article class="card" id="game">
+   <article class="card" id="game">
       <div class="thumb" role="img" aria-label="Game work thumbnail"></div>
-      <div class="content"><h2>Title aaaaaaaaaaaaaa</h2><div class="action">
-        <a class="tag" href="#game">#Game</a><a class="button" href="#">&gt; SEE MORE</a>
+      <div class="content"><h2>Unity Web Player | English_groupwork</h2><div class="action">
+        <p class="card-members">Masayan</p>
+        <a class="tag" href="#game">#Game</a><a class="button" data-open-modal="work-modal-game">&gt; SEE MORE</a>
       </div></div>
     </article>
   </section>
@@ -111,6 +112,17 @@
         side of creation that rarely reaches the spotlight. The laughter, the memories, and the
         moments that shaped the final result. We would like to share a glimpse of that atmosphere
         with you. So sit back, enjoy, and join us for one last look behind the curtain.</p>
+    </div>
+  </div>
+</div>
+<div class="work-modal" id="work-modal-game" hidden>
+  <div class="work-modal__backdrop" data-modal-close></div>
+  <div class="work-modal__panel" role="dialog" aria-modal="true" aria-labelledby="work-modal-game-title">
+    <button class="work-modal__close" type="button" data-modal-close aria-label="Close">&#215;</button>
+    <h2 class="work-modal__title" id="work-modal-game-title">Unity Web Player | English_groupwork</h2>
+    <p class="work-modal__members">Masayan</p>
+    <div class="work-modal__video-wrap">
+      <iframe src="game/index.html"></iframe>
     </div>
   </div>
 </div>
