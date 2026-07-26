@@ -317,3 +317,9 @@ body.modal-open { overflow: hidden; }
   height: 100%;
   border: 0;
 }
+
+.work-modal__shot {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
