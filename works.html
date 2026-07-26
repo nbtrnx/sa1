@@ -15,7 +15,7 @@
 <main class="page">
   <header><h1>Works</h1><nav class="filters" aria-label="Work categories">
     <a href="#short-film">#Short Film</a>
-    <a href="#advertisement">#Advertisement</a><a href="#game">#Game</a>
+    <a href="#advertisement">#Advertisement</a><a href="#game">#Game</a><a href="#web">#Web</a>
   </nav></header>
   <section class="works" aria-label="Works">
     <article class="card card--landscape" id="advertisement">
@@ -38,13 +38,39 @@
         <button class="button" type="button" data-open-modal="work-modal-film">&gt; SEE MORE</button>
       </div></div>
     </article>
-   <article class="card" id="game">
-     <img class="thumb thumb--contain" src="img/works/game/thumb.png"
+    <article class="card card--landscape" id="game">
+      <img class="thumb thumb--contain"
+           src="img/works/game/thumb.png"
            alt="game image">
-      <div class="content"><h2>Unity Web Player | English_groupwork</h2><div class="action">
+    
+      <div class="content">
+        <h2>SA-G1 Member Quiz!!</h2>
+    
         <p class="card-members">Masayan</p>
-        <a class="tag" href="#game">#Game</a><a class="button" data-open-modal="work-modal-game">&gt; SEE MORE</a>
-      </div></div>
+    
+        <div class="action">
+          <a class="tag" href="#game">#Game</a>
+          <button class="button" type="button" data-open-modal="work-modal-game">
+            &gt; SEE MORE
+          </button>
+        </div>
+      </div>
+    </article>
+
+     <article class="card card--landscape" id="web">
+      <img class="thumb thumb--contain"
+           src="img/works/web/thumb.png"
+           alt="Web image">
+      <div class="content">
+        <h2>SA G1 Web site</h2>
+        <p class="card-members">Youmi / Ginga / Nobu /Misaki / Masayan</p>
+        <div class="action">
+          <a class="tag" href="#web">#Web</a>
+          <button class="button" type="button" data-open-modal="work-modal-web">
+            &gt; SEE MORE
+          </button>
+        </div>
+      </div>
     </article>
   </section>
 </main>
@@ -120,10 +146,28 @@
   <div class="work-modal__backdrop" data-modal-close></div>
   <div class="work-modal__panel" role="dialog" aria-modal="true" aria-labelledby="work-modal-game-title">
     <button class="work-modal__close" type="button" data-modal-close aria-label="Close">&#215;</button>
-    <h2 class="work-modal__title" id="work-modal-game-title">Unity Web Player | English_groupwork</h2>
+    <h2 class="work-modal__title" id="work-modal-game-title">SA-G1 Member Quiz!!</h2>
     <p class="work-modal__members">Masayan</p>
     <div class="work-modal__video-wrap">
       <iframe src="game/index.html"></iframe>
+    </div>
+  </div>
+</div>
+
+<div class="work-modal" id="work-modal-web" hidden>
+  <div class="work-modal__backdrop" data-modal-close></div>
+  <div class="work-modal__panel" role="dialog" aria-modal="true" aria-labelledby="work-modal-web-title">
+    <button class="work-modal__close" type="button" data-modal-close aria-label="Close">&#215;</button>
+    <h2 class="work-modal__title" id="work-modal-web-title">SA G1 Web site</h2>
+    <p class="work-modal__members">Youmi / Ginga / Nobu /Misaki / Masayan</p>
+    <div class="work-modal__desc">
+      As the website team, we manage the technical and visual home for our English Production class.<br>
+While other teams focus on writing text, creating videos, or managing social media, our job is to bring it all together online.<br>
+Coding & Maintenance: Updating the GitHub Pages site with fresh code and managing formatting.<br>
+UI/UX Design: Designing a clean, professional layout so visitors can easily browse through every member's work blog.<br>
+Content Integration: Gathering text, images, and project data from all classmates and formatting it neatly into the site's code.<br>
+Quality Assurance: Testing the website across different web browsers and mobile devices to ensure a seamless reading experience.
+
     </div>
   </div>
 </div>
