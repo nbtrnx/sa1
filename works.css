@@ -323,3 +323,10 @@ body.modal-open { overflow: hidden; }
   width: 100%;
   border-radius: 12px;
 }
+
+/* Unity game embed: canvas is 960x600 plus a 38px footer, roughly 3:2 */
+.work-modal__video-wrap--game {
+  aspect-ratio: 3 / 2;
+  overflow-y: auto;
+  background: #231f20;
+}
