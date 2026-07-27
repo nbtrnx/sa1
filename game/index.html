@@ -6,6 +6,12 @@
     <title>Unity Web Player | English_groupwork</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+    <style>
+      /* Responsive embed: scale the fixed 960x600 canvas to the iframe width
+         so nothing gets clipped when the modal is smaller than the canvas */
+      #unity-container.unity-desktop { position: static; transform: none; width: 100%; }
+      #unity-canvas { width: 100%; height: auto; aspect-ratio: 960 / 600; }
+    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
