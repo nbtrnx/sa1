@@ -8,12 +8,15 @@
   <link rel="icon" href="img/sa_logo.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="shared.css?v=6">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css?v=7">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html" aria-current="page"><img class="brand-logo" src="img/sa_logo.svg" alt="">ENG SA G1</a>
+    <a class="brand" href="index.html" aria-current="page"><img class="brand-logo" src="img/daisy.svg" alt="">ENG SA G1</a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="works.html">WORK</a>
       <a href="blog.html">BLOG</a>
@@ -25,7 +28,7 @@
       <img class="hero-bg" src="img/hero_bg.jpg" alt="" aria-hidden="true">
       <img
         class="hero-logo"
-        src="img/sa-ez-logo.png"
+        src="img/sa-ez-logo-yellow.png"
         alt="英語ってSa,Ez"
       >
     </section>
@@ -63,84 +66,65 @@
         <div class="section-heading">
           <h2 id="members-title">Members</h2>
         </div>
-        <!-- 顔写真: <span class="member-photo"><img src="img/members/xxx.jpg" alt="名前"></span>
+        <!-- 顔写真: <span class="member-egg"><span class="member-photo"><img src="img/members/xxx.jpg" alt="名前"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"></span>
              モーダルのteam/roleは data-team="..." data-role="..." をカードのbuttonに追加すると表示される -->
         <div class="member-grid">
-          <button type="button" class="card card--member" data-team="" data-role="Head Cheerleader" data-photo-zoom="1.1" data-major="Teaching">
-            <span class="member-photo"><img src="img/members/maki.jpg" alt="Maki"></span>
-            <p class="member-name">Maki</p>
+          <button type="button" class="card card--member" data-team="" data-role="Head Cheerleader" data-photo-zoom="1.1" data-major="Teaching" data-photo-zoom-card="1.7">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/maki.jpg" alt="Maki"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Maki</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="web" data-role="Web Design / Front-end Development" data-major="3DCG">
-            <span class="member-photo"><img src="img/members/ginga.jpg" alt="Ginga"></span>
-            <p class="member-name">Ginga</p>
+          <button type="button" class="card card--member" data-team="web" data-role="Web Design / Front-end Development" data-photo-zoom="1.0" data-major="3DCG">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/ginga.jpg" alt="Ginga"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Ginga</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="advertisement" data-role="Photo Direction" data-photo-zoom="1.1" data-major="Podcast, Video Editing, Project Planning, Entertaining">
-            <span class="member-photo"><img src="img/members/maiko.jpg" alt="Maiko"></span>
-            <p class="member-name">Maiko</p>
+          <button type="button" class="card card--member" data-team="advertisement" data-role="Photo Direction" data-photo-zoom="1.1" data-major="Podcast, Video Editing, Project Planning, Entertaining" data-photo-zoom-card="1.7">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/maiko.jpg" alt="Maiko"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Maiko</p></span>
           </button>
           <button type="button" class="card card--member" data-team="game" data-role="Game Programmer" data-major="Game Programming">
-            <span class="member-photo"><img src="img/members/masayan.jpg" alt="Masayan"></span>
-            <p class="member-name">Masayan</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/masayan.jpg" alt="Masayan"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Masayan</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="web" data-role="development" data-major="UIUX design">
-            <span class="member-photo"><img src="img/members/misaki.jpg" alt="Misaki"></span>
-            <p class="member-name">Misaki</p>
+          <button type="button" class="card card--member" data-team="web" data-role="development" data-major="UIUX design" data-photo-pos-card="center 70%">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/misaki.jpg" alt="Misaki"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Misaki</p></span>
           </button>
           <button type="button" class="card card--member" data-team="opening" data-role="editor / MC" data-major="Liberal Arts" data-photo-pos="25% center" data-photo-pos-modal="center">
-            <span class="member-photo"><img src="img/members/mizuto.jpg" alt="Mizuto"></span>
-            <p class="member-name">Mizuto</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/mizuto.jpg" alt="Mizuto"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Mizuto</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="short film" data-role="actor" data-photo-zoom="1.2" data-major="3DCG">
-            <span class="member-photo"><img src="img/members/momoka.jpg" alt="Momoka"></span>
-            <p class="member-name">Momoka</p>
+          <button type="button" class="card card--member" data-team="short film" data-role="actor" data-photo-zoom="1.2" data-major="3DCG" data-photo-zoom-card="1.8" data-photo-pos-card="center 30%">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/momoka.jpg" alt="Momoka"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Momoka</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="short film" data-role="actor (villain)" data-major="Motion Graphics">
-            <span class="member-photo"><img src="img/members/nagai.jpg" alt="Nagai"></span>
-            <p class="member-name">Nagai</p>
+          <button type="button" class="card card--member" data-team="short film" data-role="actor (villain)" data-major="Motion Graphics" data-photo-zoom-card="1.1">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/nagai.jpg" alt="Nagai"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Nagai</p></span>
           </button>
           <button type="button" class="card card--member" data-team="web" data-role="design and code Blog section of the website" data-major="Graphic Design, New Media Art">
-            <span class="member-photo"><img src="img/members/nobu.jpg" alt="Nobuteru"></span>
-            <p class="member-name">Nobuteru</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/nobu.jpg" alt="Nobuteru"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Nobuteru</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="" data-role="" data-major="3DCG, sentence">
-            <span class="member-photo"><img src="img/members/shu.jpg" alt="Shu"></span>
-            <p class="member-name">Shu</p>
+          <button type="button" class="card card--member" data-team="" data-role="" data-major="3DCG, sentence" data-photo-zoom-card="1.5">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/shu.jpg" alt="Shu"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Shu</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="advertisement" data-role="editor" data-major="VR">
-            <span class="member-photo"><img src="img/members/soomin.jpg" alt="Soomin"></span>
-            <p class="member-name">Soomin</p>
+          <button type="button" class="card card--member" data-team="advertisement" data-role="editor" data-major="VR" data-photo-zoom-card="1.5">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/soomin.jpg" alt="Soomin"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Soomin</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="web" data-role="Web Design" data-photo-zoom="1.2" data-major="Web Design, Graphic Design, UI Design">
-            <span class="member-photo"><img src="img/members/youmi.jpg" alt="Youmi / Naga(c)"></span>
-            <p class="member-name">Youmi / Naga(c)</p>
+          <button type="button" class="card card--member" data-team="web" data-role="Web Design" data-photo-zoom="1.2" data-major="Web Design, Graphic Design, UI Design" data-photo-zoom-card="1.8" data-photo-pos-card="center 60%">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/youmi.jpg" alt="Youmi / Naga(c)"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Youmi / Naga(c)</p></span>
           </button>
           <button type="button" class="card card--member" data-team="short film" data-role="Videographer / Scriptwriter / Editor" data-photo-pos="center 63%" data-major="VFX">
-            <span class="member-photo"><img src="img/members/aishah.jpg" alt="Aishah"></span>
-            <p class="member-name">Aishah</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/aishah.jpg" alt="Aishah"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Aishah</p></span>
           </button>
           <button type="button" class="card card--member" data-team="advertisement" data-role="photographer" data-major="video edit, web design">
-            <span class="member-photo"><img src="img/members/amane.jpg" alt="amane"></span>
-            <p class="member-name">amane</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/amane.jpg" alt="amane"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">amane</p></span>
           </button>
           <button type="button" class="card card--member" data-team="ending" data-role="Poster design" data-major="VFX">
-            <span class="member-photo"><img src="img/members/kenyoung.jpg" alt="Ken Young"></span>
-            <p class="member-name">Ken Young</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/kenyoung.jpg" alt="Ken Young"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Ken Young</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="opening" data-role="Made a script of presentation" data-major="Making film" data-photo-pos-modal="center 45%">
-            <span class="member-photo"><img src="img/members/nanasa.jpg" alt="Nanasa"></span>
-            <p class="member-name">Nanasa</p>
+          <button type="button" class="card card--member" data-team="opening" data-role="Made a script of presentation" data-major="Making film" data-photo-pos-modal="center 45%" data-photo-zoom-card="1.0">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/nanasa.jpg" alt="Nanasa"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Nanasa</p></span>
           </button>
           <button type="button" class="card card--member" data-team="opening" data-role="filming, creating comic-style images of the cast, and editing" data-photo-pos="center 25%" data-major="3DCG AI">
-            <span class="member-photo"><img src="img/members/marin.jpg" alt="Marin"></span>
-            <p class="member-name">Marin</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/marin.jpg" alt="Marin"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Marin</p></span>
           </button>
           <button type="button" class="card card--member" data-team="ending" data-role="Direction and creating the details" data-photo-pos="center 40%" data-major="motion graphics / Stage production">
-            <span class="member-photo"><img src="img/members/kimura.jpg" alt="Kimura / little"></span>
-            <p class="member-name">Kimura / little</p>
+            <span class="member-egg"><span class="member-photo"><img src="img/members/kimura.jpg" alt="Kimura / little"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Kimura / little</p></span>
           </button>
-          <button type="button" class="card card--member" data-team="ending" data-role="Behind-the-Scenes Videographer" data-photo-pos="center 60%" data-major="Business">
-            <span class="member-photo"><img src="img/members/hosokawa.jpg" alt="Hosokawa"></span>
-            <p class="member-name">Hosokawa</p>
+          <button type="button" class="card card--member" data-team="ending" data-role="Behind-the-Scenes Videographer" data-photo-pos="center 60%" data-major="Business" data-photo-zoom-card="1.0">
+            <span class="member-egg"><span class="member-photo"><img src="img/members/hosokawa.jpg" alt="Hosokawa"></span><img class="card-frame" src="img/tamagotchi.svg" alt="" aria-hidden="true"><p class="member-name">Hosokawa</p></span>
           </button>
         </div>
       </div>
@@ -167,8 +151,8 @@
   </main>
 
   <footer class="site-footer">
-  <img class="footer-logo" src="img/sa_logo.svg" alt="ENG SA G1 logo">
-  <small>&copy; 2026 ENG SA G1. All rights reserved.</small>
+  <img class="footer-logo" src="img/daisy.svg" alt="ENG SA G1 logo">
+  <small>&copy; 2026 ENG SA G1 &#10045; ALL RIGHTS RESERVED</small>
 </footer>
   <div class="member-modal" id="member-modal" hidden>
     <div class="member-modal__backdrop" data-modal-close></div>
