@@ -82,7 +82,7 @@ a { color: inherit; }
 
 /* ===== Mac-style window card ===== */
 .card--window {
-  background: var(--cream);
+  background: #fff;
   border: 3px solid var(--ink);
   border-radius: 16px;
   overflow: hidden;

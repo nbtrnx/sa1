@@ -40,6 +40,11 @@
   height: auto;
 }
 
+.brand-daisy {
+  width: clamp(30px, 3vw, 46px);
+  height: auto;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
@@ -95,6 +100,11 @@
 
 .footer-logo {
   width: clamp(36px, 3.5vw, 54px);
+  height: auto;
+}
+
+.footer-daisy {
+  width: clamp(28px, 2.8vw, 42px);
   height: auto;
 }
 
