@@ -439,7 +439,7 @@ body.modal-open { overflow: hidden; }
 }
 
 .site-nav a::after { display: none; } /* remove shared underline */
-.site-nav a:hover { background: var(--yellow); transform: translateY(-2px); }
+.site-nav a:hover { background: var(--orange); transform: translateY(-2px); }
 .site-nav a[aria-current="page"] { background: var(--yellow); }
 
 .brand:focus-visible,

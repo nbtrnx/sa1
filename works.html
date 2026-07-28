@@ -5,11 +5,14 @@
   <title>Works — Portfolio</title>  <link rel="icon" href="img/sa_logo.svg" type="image/svg+xml">
   <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="works.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css?v=7"><link rel="stylesheet" href="works.css?v=7">
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="index.html"><img class="brand-logo" src="img/sa_logo.svg" alt="">ENG SA G1</a>
+  <a class="brand" href="index.html"><img class="brand-logo" src="img/daisy.svg" alt="">ENG SA G1</a>
   <nav class="site-nav" aria-label="Main navigation">
     <a href="works.html" aria-current="page">WORK</a>
     <a href="blog.html">BLOG</a>
@@ -21,7 +24,9 @@
     <a href="#advertisement">#Advertisement</a><a href="#game">#Game</a><a href="#web">#Web</a>
   </nav></header>
   <section class="works" aria-label="Works">
-    <article class="card card--landscape" id="advertisement">
+    <article class="card card--window" id="advertisement">
+      <div class="titlebar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="titlebar-title">Welcome to the SA Class</span></div>
+      <div class="window-body">
       <img class="thumb thumb--contain" src="img/works/advertisement/page-1.jpg"
            alt="Welcome to the SA Class — advertisement page 1">
       <div class="content"><h2>Welcome to the SA Class</h2>
@@ -30,8 +35,11 @@
         <a class="tag" href="#advertisement">#Advertisement</a>
         <button class="button" type="button" data-open-modal="work-modal-ad">&gt; SEE MORE</button>
       </div></div>
+      </div>
     </article>
-    <article class="card card--landscape" id="short-film">
+    <article class="card card--window" id="short-film">
+      <div class="titlebar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="titlebar-title">The Great Coke Chase</span></div>
+      <div class="window-body">
       <img class="thumb thumb--contain" src="img/works/short-film/thumb.jpg"
            alt="The Great Coke Chase">
       <div class="content"><h2>The Great Coke Chase</h2>
@@ -40,8 +48,11 @@
         <a class="tag" href="#short-film">#Short Film</a>
         <button class="button" type="button" data-open-modal="work-modal-film">&gt; SEE MORE</button>
       </div></div>
+      </div>
     </article>
-    <article class="card card--landscape" id="game">
+    <article class="card card--window" id="game">
+      <div class="titlebar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="titlebar-title">SA-G1 Member Quiz!!</span></div>
+      <div class="window-body">
       <img class="thumb thumb--contain" src="img/works/game/thumb.png"
            alt="game image">
       <div class="content"><h2>SA-G1 Member Quiz!!</h2>
@@ -50,8 +61,11 @@
         <a class="tag" href="#game">#Game</a>
         <button class="button" type="button" data-open-modal="work-modal-game">&gt; SEE MORE</button>
       </div></div>
+      </div>
     </article>
-    <article class="card card--landscape" id="web">
+    <article class="card card--window" id="web">
+      <div class="titlebar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="titlebar-title">SA G1 Web site</span></div>
+      <div class="window-body">
       <img class="thumb thumb--contain" src="img/works/web/thumb.jpg"
            alt="SA G1 Web site">
       <div class="content"><h2>SA G1 Web site</h2>
@@ -60,12 +74,13 @@
         <a class="tag" href="#web">#Web</a>
         <button class="button" type="button" data-open-modal="work-modal-web">&gt; SEE MORE</button>
       </div></div>
+      </div>
     </article>
   </section>
 </main>
 <footer class="site-footer">
-  <img class="footer-logo" src="img/sa_logo.svg" alt="ENG SA G1 logo">
-  <small>&copy; 2026 ENG SA G1. All rights reserved.</small>
+  <img class="footer-logo" src="img/daisy.svg" alt="ENG SA G1 logo">
+  <small>&copy; 2026 ENG SA G1 &#10045; ALL RIGHTS RESERVED</small>
 </footer>
 <div class="work-modal" id="work-modal-ad" hidden>
   <div class="work-modal__backdrop" data-modal-close></div>
