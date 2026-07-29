@@ -32,11 +32,23 @@ document.querySelectorAll('[data-carousel]').forEach((row) => {
 
 // Member modal: tap a member card to see photo + name + team/role.
 // Fill in real info by adding data-team="..." data-role="..." to a card button.
-// Apply per-member crop settings: data-photo-pos (position), data-photo-zoom (scale).
-// data-photo-pos-modal / data-photo-zoom-modal override them for the modal only.
+// Per-member crop: data-photo-pos (position), data-photo-zoom (scale) apply to both.
+//   card only:  data-photo-pos-card / data-photo-zoom-card
+//   modal only: data-photo-pos-modal / data-photo-zoom-modal
+// The small tamagotchi window gets an extra base zoom so faces read bigger,
+// without affecting the modal photo.
+const CARD_ZOOM = 1.3;
 const applyPhotoCrop = (img, card, forModal = false) => {
-  const pos = (forModal && card.dataset.photoPosModal) || card.dataset.photoPos || 'center';
-  const zoom = parseFloat((forModal && card.dataset.photoZoomModal) || card.dataset.photoZoom || '1');
+  const d = card.dataset;
+  const pos = (forModal ? d.photoPosModal : d.photoPosCard) || d.photoPos || 'center';
+  let zoom;
+  if (forModal) {
+    zoom = parseFloat(d.photoZoomModal || d.photoZoom || '1');
+  } else if (d.photoZoomCard) {
+    zoom = parseFloat(d.photoZoomCard);
+  } else {
+    zoom = parseFloat(d.photoZoom || '1') * CARD_ZOOM;
+  }
   img.style.objectPosition = pos;
   img.style.transformOrigin = pos;
   img.style.transform = zoom !== 1 ? `scale(${zoom})` : '';
@@ -55,6 +67,7 @@ if (modal) {
   const roleEl = modal.querySelector('[data-field="role"]');
   const majorEl = modal.querySelector('[data-field="major"]');
   let lastFocused = null;
+  let openedViaKeyboard = false;
 
   const openModal = (card) => {
     const img = card.querySelector('.member-photo img');
@@ -85,11 +98,14 @@ if (modal) {
   const closeModal = () => {
     modal.hidden = true;
     document.body.classList.remove('modal-open');
-    lastFocused?.focus();
+    // Only restore focus (and its ring) when the modal was opened by keyboard,
+    // so mouse users don't get a focus outline on the card after closing.
+    if (openedViaKeyboard) lastFocused?.focus();
   };
 
   document.querySelectorAll('.card--member').forEach((card) => {
-    card.addEventListener('click', () => openModal(card));
+    // click detail === 0 means the button was activated via keyboard (Enter/Space)
+    card.addEventListener('click', (e) => { openedViaKeyboard = e.detail === 0; openModal(card); });
   });
   modal.querySelectorAll('[data-modal-close]').forEach((el) => {
     el.addEventListener('click', closeModal);
